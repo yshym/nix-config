@@ -67,6 +67,7 @@ in
       yabai -m rule --add app="^Stickies$"        manage=off
       yabai -m rule --add app="^System Settings$" manage=off
       yabai -m rule --add app="^choose$"          manage=off
+      yabai -m rule --add app="^Rex$" title="^Settings" manage=off
 
       # signals
       yabai -m signal --add event=dock_did_restart action="sudo yabai --load-sa"
