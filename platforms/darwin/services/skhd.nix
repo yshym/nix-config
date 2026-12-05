@@ -8,7 +8,8 @@
       cmd - d : ${pkgs.my.Menu}/bin/Menu --drun --server
 
       # open terminal
-      alt - return : alacritty
+      alt - return : "$HOME/Applications/Nix/Rex.app/Contents/Helpers/Rex Server.rex/Contents/MacOS/rex" \
+        -C mbp16 do client.quick_terminal.toggle
 
       # change keyboard layout
       # ctrl - z : change-keyboard-layout "com.apple.keylayout.ABC"
